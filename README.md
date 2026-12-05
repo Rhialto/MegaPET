@@ -413,6 +413,7 @@ Possible future work
 - When there is an expansion board which can support an external RS-232 port, the ACIA can be added to the SuperPET. If the M2M framework supports this too.
 - Similar for an extra numerical keypad: the keyboard could be improved.
 - Supply the disk unit with a track buffer for each drive, instead of a shared one.
+- Implement keyboard "ghosting". Normally this is considered a hardware bug but in the B keyboard table there are a few entries for unused keys that may be reached by ghosting, and produce somewhat useful control codes.
 - Turbo mode, with 2x, 4x CPU speed. Probably won't speed up VIA timers and the disk unit. May also be tricky for the 6809.
 
 CREDITS
@@ -435,6 +436,14 @@ This project is based on, and would have been impossible without, the following 
 
 Release Notes
 -------------
+
+### v1.4
+
+Just a few small changes that each separately would not be worth a release.
+
+- QNICE fix for FAT32 directory listings.
+- Fixes for the 2001+ieee ROM; see [VICE bug 2280](https://sourceforge.net/p/vice-emu/bugs/2280/).
+- Optimized the access of Hyperram a bit (read-ahead caching for lower latency).
 
 ### v1.3, v1.3-no8050
 

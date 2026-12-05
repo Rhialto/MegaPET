@@ -40,25 +40,25 @@ end entity avm_cache_rhi;
 
 architecture synthesis of avm_cache_rhi is
 
-attribute mark_debug : string;
-attribute mark_debug of s_avm_waitrequest_o     : signal is "true";
-attribute mark_debug of s_avm_write_i           : signal is "true";
-attribute mark_debug of s_avm_read_i            : signal is "true";
-attribute mark_debug of s_avm_address_i         : signal is "true";
-attribute mark_debug of s_avm_writedata_i       : signal is "true";
-attribute mark_debug of s_avm_byteenable_i      : signal is "true";
-attribute mark_debug of s_avm_burstcount_i      : signal is "true";
-attribute mark_debug of s_avm_readdata_o        : signal is "true";
-attribute mark_debug of s_avm_readdatavalid_o   : signal is "true";
-attribute mark_debug of m_avm_waitrequest_i     : signal is "true";
-attribute mark_debug of m_avm_write_o           : signal is "true";
-attribute mark_debug of m_avm_read_o            : signal is "true";
-attribute mark_debug of m_avm_address_o         : signal is "true";
-attribute mark_debug of m_avm_writedata_o       : signal is "true";
-attribute mark_debug of m_avm_byteenable_o      : signal is "true";
-attribute mark_debug of m_avm_burstcount_o      : signal is "true";
-attribute mark_debug of m_avm_readdata_i        : signal is "true";
-attribute mark_debug of m_avm_readdatavalid_i   : signal is "true";
+-- attribute mark_debug : string;
+-- attribute mark_debug of s_avm_waitrequest_o     : signal is "true";
+-- attribute mark_debug of s_avm_write_i           : signal is "true";
+-- attribute mark_debug of s_avm_read_i            : signal is "true";
+-- attribute mark_debug of s_avm_address_i         : signal is "true";
+-- attribute mark_debug of s_avm_writedata_i       : signal is "true";
+-- attribute mark_debug of s_avm_byteenable_i      : signal is "true";
+-- attribute mark_debug of s_avm_burstcount_i      : signal is "true";
+-- attribute mark_debug of s_avm_readdata_o        : signal is "true";
+-- attribute mark_debug of s_avm_readdatavalid_o   : signal is "true";
+-- attribute mark_debug of m_avm_waitrequest_i     : signal is "true";
+-- attribute mark_debug of m_avm_write_o           : signal is "true";
+-- attribute mark_debug of m_avm_read_o            : signal is "true";
+-- attribute mark_debug of m_avm_address_o         : signal is "true";
+-- attribute mark_debug of m_avm_writedata_o       : signal is "true";
+-- attribute mark_debug of m_avm_byteenable_o      : signal is "true";
+-- attribute mark_debug of m_avm_burstcount_o      : signal is "true";
+-- attribute mark_debug of m_avm_readdata_i        : signal is "true";
+-- attribute mark_debug of m_avm_readdatavalid_i   : signal is "true";
 
    type mem_t is array (0 to G_CACHE_SIZE-1) of std_logic_vector(G_DATA_SIZE-1 downto 0);
    type t_state is (IDLE_ST, READING_ST);
@@ -76,14 +76,14 @@ attribute mark_debug of m_avm_readdatavalid_i   : signal is "true";
    signal cache_wr_hit_s : std_logic;
    signal cache_filled_s : std_logic;
 
-attribute mark_debug of cache_addr: signal is "true";
-attribute mark_debug of cache_count: signal is "true";
-attribute mark_debug of rd_burstcount: signal is "true";
-attribute mark_debug of state: signal is "true";
-attribute mark_debug of cache_offset_s: signal is "true";
-attribute mark_debug of cache_rd_hit_s: signal is "true";
-attribute mark_debug of cache_wr_hit_s: signal is "true";
-attribute mark_debug of cache_filled_s: signal is "true";
+-- attribute mark_debug of cache_addr: signal is "true";
+-- attribute mark_debug of cache_count: signal is "true";
+-- attribute mark_debug of rd_burstcount: signal is "true";
+-- attribute mark_debug of state: signal is "true";
+-- attribute mark_debug of cache_offset_s: signal is "true";
+-- attribute mark_debug of cache_rd_hit_s: signal is "true";
+-- attribute mark_debug of cache_wr_hit_s: signal is "true";
+-- attribute mark_debug of cache_filled_s: signal is "true";
 
 begin
 

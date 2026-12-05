@@ -771,7 +771,7 @@ begin
             hr_readdata_i             => hr_disk1_readdata,
             hr_readdatavalid_i        => hr_disk1_readdatavalid,
             hr_waitrequest_i          => hr_disk1_waitrequest
-         ); -- i_mount_buf_wrapper0
+         ); -- i_mount_buf_wrapper1
 
    end generate Choose_Disk;        -- CFG_OMIT_8x50_DISK
 
