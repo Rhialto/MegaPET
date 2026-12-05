@@ -441,9 +441,10 @@ Release Notes
 
 Just a few small changes that each separately would not be worth a release.
 
-- QNICE fix for FAT32 directory listings.
+- [QNICE fix for FAT32 directory listings](https://github.com/sy2002/QNICE-FPGA/issues/204).
 - Fixes for the 2001+ieee ROM; see [VICE bug 2280](https://sourceforge.net/p/vice-emu/bugs/2280/).
 - Optimized the access of Hyperram a bit (read-ahead caching for lower latency).
+- The -no8050 version seems no longer needed: at least v1.3 was reported to work fine on a R3 board.
 
 ### v1.3, v1.3-no8050
 
