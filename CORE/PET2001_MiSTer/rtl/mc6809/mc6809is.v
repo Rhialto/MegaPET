@@ -3954,6 +3954,7 @@ begin
             INTTYPE_SWI:
             begin
                 addr_nxt = `SWI_VECTOR;
+                BS_nxt         =  1'b1; // ACK Interrupt
             end
             INTTYPE_FIRQ:
             begin
@@ -3963,10 +3964,12 @@ begin
             INTTYPE_SWI2:
             begin
                 addr_nxt = `SWI2_VECTOR;
+                BS_nxt         =  1'b1; // ACK Interrupt
             end
             INTTYPE_SWI3:
             begin
                 addr_nxt = `SWI3_VECTOR;
+                BS_nxt         =  1'b1; // ACK Interrupt
             end
             default: // make the default an IRQ, even though it really should never happen 
             begin
@@ -4003,6 +4006,7 @@ begin
             INTTYPE_SWI:
             begin
                 addr_nxt = `SWI_VECTOR+16'H1;
+                BS_nxt         =  1'b1; // ACK Interrupt
                 cc_nxt[CC_F_BIT] = 1'b1;
                 cc_nxt[CC_I_BIT] = 1'b1;
                 rLIC = 1'b1;
@@ -4017,11 +4021,13 @@ begin
             INTTYPE_SWI2:
             begin
                 addr_nxt = `SWI2_VECTOR+16'H1;
+                BS_nxt         =  1'b1; // ACK Interrupt
                 rLIC = 1'b1;                
             end                  
             INTTYPE_SWI3:
             begin
                 addr_nxt = `SWI3_VECTOR+16'H1;
+                BS_nxt         =  1'b1; // ACK Interrupt
                 rLIC = 1'b1;
             end                
             default:
