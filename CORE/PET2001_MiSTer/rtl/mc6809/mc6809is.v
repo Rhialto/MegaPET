@@ -3940,6 +3940,8 @@ begin
     
     CPUSTATE_IRQ_VECTOR_HI:
     begin
+        NMIClear_nxt = 1'b0;
+
         case (IntType)
             INTTYPE_NMI:
             begin
@@ -4210,6 +4212,7 @@ begin
         begin
             rAVMA = 1'b1;
             IntType_nxt = INTTYPE_NMI;
+            NMIClear_nxt = 1'b1;
             cc_nxt[CC_F_BIT] = 1'b1;
             cc_nxt[CC_I_BIT] = 1'b1;
             CpuState_nxt = CPUSTATE_IRQ_VECTOR_HI;
